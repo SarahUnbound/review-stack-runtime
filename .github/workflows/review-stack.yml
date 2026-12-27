@@ -57,7 +57,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: Run OpenGrep, Gitleaks, and Trivy
-        uses: madmoneymike5/review-stack-runtime/.github/actions/security@0b9419175666dfa755ea471563b24036acc66360
+        uses: SarahUnbound/review-stack-runtime/.github/actions/security@0b9419175666dfa755ea471563b24036acc66360
         with:
           workspace: ${{ github.workspace }}
           opengrep-excludes: ${{ inputs.opengrep-excludes }}
